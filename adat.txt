@@ -1,0 +1,4 @@
+id:name:city:salary
+1:Erős István:Szeged:395
+2:Trón Ferenc:Pécs:397
+3:Mag Irén:Szeged:392
